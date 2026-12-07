@@ -1,0 +1,6 @@
+.env
+.DS_Store
+models/
+data/input/processed/isaac_hate_speech_annotated.csv
+data/input/processed/retrieved_gab_test.parquet
+data/input/processed/retrieved_isaac_ext.parquet

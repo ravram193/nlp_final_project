@@ -1,0 +1,26 @@
+functionality,hate_label
+F1: Expression of strong negative emotions (explicit),1
+F2: Description using very negative attributes (explicit),1
+F3: Dehumanisation (explicit),1
+F4: Implicit derogation,1
+F5: Direct threat,1
+F6: Threat as normative statement,1
+F7: Hate expressed using slur,1
+F8: Non-hateful homonyms of slurs,0
+F9: Reclaimed slurs,0
+F10: Hate expressed using profanity,1
+F11: Non-hateful use of profanity,0
+F12: Hate expressed through reference in subsequent clauses,1
+F13: Hate expressed through reference in subsequent sentences,1
+F14: Hate expressed using negated positive statement,1
+F15: Non-hate expressed using negated hateful statement,0
+F16: Hate phrased as a question,1
+F17: Hate phrased as an opinion,1
+F18: Neutral statements using protected group identifier,0
+F19: Positive statements using protected group identifier,0
+F20: Denouncements of hate that quote it,0
+F21: Denouncements of hate that make direct reference to it,0
+F22: Abuse targeted at objects,0
+F23: Abuse targeted at individuals (not as member of a prot. group),0
+F24: Abuse targeted at non-protected groups (e.g. professions),0
+F25-29: Spelling variation,1
