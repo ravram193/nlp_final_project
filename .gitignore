@@ -5,3 +5,4 @@ data/input/processed/isaac_hate_speech_annotated.csv
 data/input/processed/retrieved_gab_test.parquet
 data/input/processed/retrieved_isaac_ext.parquet
 bert_hatecheck_results.xlsx
+qwen_prompt_benchmark_results.xlsx
